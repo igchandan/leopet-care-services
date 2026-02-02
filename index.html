@@ -1,0 +1,329 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Centered Navbar</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Service</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Gallery</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Pages
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Elements</a></li>
+                <li><a class="dropdown-item" href="#">Single Block</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<section class="hero d-flex align-items-center justify-content-center text-center">
+  <div class="container">
+    <h1 class="hero-title text-danger fw-light fs-4">Welcome to Leopet</h1>
+    <p class="hero-subtitle fw-semibold display-6">Give your pet Best Care</p>
+    <a href="#" class="btn btn-outline-light mt-3 px-4 py-2 fw-semibold">Our Services</a>
+  </div>
+</section>
+
+
+    <br>
+    <br>
+
+    <!-- About Section -->
+    <section class="about py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          
+          <!-- Left side image -->
+          <div class="col-lg-6 col-md-6 col-12 mb-4 mb-md-0 text-center">
+            <img src="images/about.png" alt="About" class="img-fluid rounded shadow">
+          </div>
+
+          <!-- Right side content -->
+          <div class="col-lg-6 col-md-6 col-12 text-center text-md-start">
+            <img class="about_icon" src="images/about_icon.png" alt="Icon" class="mb-3" style="width: 70px;">
+            <h2 class="fw-bold mb-3">We care your pet As you care </h2>
+            <p class="mb-4">
+              Working in conjunction with humanitarian aid agencies, we have supported programmes to help alleviate human suffering through animal welfare when people might depend on livestock as their only source of income or food.
+            </p>
+            <a href="#" class="btn btn-primary px-4 py-2">About Us</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Intro Section -->
+  <section class="services-intro text-center py-5">
+    <div class="container">
+      <img src="images/about_icon.png" alt="Icon" class="services-icon mb-3">
+      <h2 class="mb-3">We Provide Best Services</h2>
+      <p>
+        Working in conjunction with humanitarian aid agencies, we have supported programmes
+        to help alleviate human suffering through animal welfare when people might depend
+        on livestock as their only source of income or food.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Cards Section -->
+  <section class="services py-5">
+    <div class="container">
+      <div class="row text-center g-4">
+        
+        <!-- Service 1 -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <img src="images/single_service_1.png" alt="Pet Surgeries" class="img-fluid mb-3 service-img">
+          <h4>Pet Surgeries</h4>
+          <p>
+            Our free veterinary services are available to pets whose owners are on certain
+            means-tested benefits.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <img src="images/single_service_2.png" alt="Pet Adoption" class="img-fluid mb-3 service-img">
+          <h4>Pet Adoption</h4>
+          <p>
+            Our free veterinary services are available to pets whose owners are on certain
+            means-tested benefits.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <img src="images/single_service_3.png" alt="Pet Care" class="img-fluid mb-3 service-img">
+          <h4>Pet Care</h4>
+          <p>
+            Our free veterinary services are available to pets whose owners are on certain
+            means-tested benefits.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ADOPT SECTION -->
+  <section class="adopt py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6 col-md-6 col-12 adopt-content mb-4 mb-md-0">
+          <h2>We Need Your Help <br> Adopt Us</h2>
+          <p>
+            Working in conjunction with humanitarian aid agencies, we have supported programmes
+            to help alleviate human suffering through animal welfare when people might depend
+            on livestock as their only source of income or food.
+          </p>
+
+          <div class="adopt-stats d-flex align-items-center justify-content-start gap-4 mt-4">
+            <div class="text-center">
+              <img src="images/adopt_icon_1.png" alt="Icon 1" class="adopt-icon mb-2">
+              <h4>590+</h4>
+              <p>Pets Available</p>
+            </div>
+            <div class="text-center">
+              <img src="images/adopt_icon_2.png" alt="Icon 2" class="adopt-icon mb-2">
+              <h4>300+</h4>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+
+          <button class="btn btn-primary mt-4">Browse Now</button>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="col-lg-6 col-md-6 col-12 text-center">
+          <img src="images/adopt_img.png" alt="Adopt Image" class="adopt-img img-fluid">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW SECTION -->
+  <section class="review text-center py-5">
+    <div class="container">
+      <img src="images/review_img_1.png" alt="Reviewer" class="reviewer-img mb-3">
+      
+      <p class="review-text mx-auto">
+        “Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Nulla vitae elit libero, a pharetra augue. Sed posuere consectetur est at lobortis.”
+      </p>
+      
+      <div class="review-author mt-3">
+        <i class="bi bi-quote"></i>
+        <span>Jon Miller</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer Section -->
+  <section class="volunteer py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left side image -->
+        <div class="col-lg-6 col-md-6 col-12 mb-4 mb-md-0 text-center text-md-start">
+          <img src="images/valunteer_img.png" alt="Volunteer" class="img-fluid">
+        </div>
+
+        <!-- Right side content -->
+        <div class="col-lg-6 col-md-6 col-12 text-start">
+          <img src="images/about_icon.png" alt="Icon" class="volunteer-icon mb-3">
+          <h2 class="fw-light mb-3">Become a Volunteer To help them</h2>
+          <p class="fw-light mb-4">
+            A created won't created subdue a every green his set which above firmament earth firmament.
+            Seed firmament be likeness fruitful to called waters. Given great said seasons his midst beast.
+          </p>
+          <a href="#" class="btn btn-primary px-4 py-2">Read More</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER SECTION ========== -->
+  <footer class="footer text-white">
+    <div class="footer-overlay py-5">
+      <div class="container text-center">
+        
+        <!-- Subscribe Section -->
+        <img src="images/footer_bg.png" alt="Footer Background" class="footer-bg d-none">
+        <h2 class="fw-light mb-3">Subscribe Newsletter</h2>
+        <p class="fw-light mb-4">
+          We strictly follow the State Board’s sanitary and disinfection guidelines.
+        </p>
+
+        <!-- Email Form -->
+        <form class="footer-form d-flex flex-column flex-md-row justify-content-center align-items-center gap-3 mb-5">
+          <input type="text" class="form-control w-auto px-3 py-2" placeholder="Enter your email">
+          <button class="btn btn-primary px-4 py-2">Free Trial</button>
+        </form>
+
+        <!-- Footer Menu -->
+        <div class="row text-start text-md-start gy-4">
+          <!-- Menu -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h5 class="fw-semibold mb-3">Menu</h5>
+            <ul class="list-unstyled">
+              <li>Home</li>
+              <li>About</li>
+              <li>Shop</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h5 class="fw-semibold mb-3">Contact</h5>
+            <ul class="list-unstyled">
+              <li>10 983 456 3669</li>
+              <li>reserve@manicure.com</li>
+            </ul>
+          </div>
+
+          <!-- Address -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h5 class="fw-semibold mb-3">Address</h5>
+            <ul class="list-unstyled">
+              <li>700, Green lane, New York, USA</li>
+              <li>Get Direction</li>
+            </ul>
+          </div>
+
+          <!-- Opening Hour -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h5 class="fw-semibold mb-3">Opening Hour</h5>
+            <ul class="list-unstyled">
+              <li>Mon-Fri (9.00-6.00)</li>
+              <li>Sat-Sun (Closed)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <hr class="my-5 text-white opacity-50">
+
+        <!-- Bottom Footer -->
+        <div class="row align-items-center">
+          <div class="col-lg-6 col-12 text-center text-lg-start mb-3 mb-lg-0">
+            <img src="images/footer_logo.png" alt="Footer Logo" class="footer-logo">
+          </div>
+          <div class="col-lg-6 col-12 text-center text-lg-end">
+            <p class="mb-0 small">
+              Copyright ©2025 All rights reserved | This template is made with ❤️ by Colorlib
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  </html>
